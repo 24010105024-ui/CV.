@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamza Raza - CV</title>
+    <style>
+        :root {
+            --primary-teal: #40aba3;
+            --text-dark: #333;
+            --text-gray: #666;
+            --border-light: #e0e0e0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            color: var(--text-dark);
+        }
+
+        .resume-container {
+            background: white;
+            width: 850px;
+            min-height: 1100px;
+            padding: 40px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* Header Section */
+        header {
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid var(--primary-teal);
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            background-color: #eee;
+            border-radius: 50%;
+            border: 3px solid var(--primary-teal);
+            margin-right: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 50px;
+        }
+
+        .header-text h1 {
+            color: var(--primary-teal);
+            margin: 0;
+            font-size: 32px;
+            text-transform: uppercase;
+        }
+
+        .header-text p {
+            font-size: 14px;
+            line-height: 1.6;
+            color: var(--text-gray);
+            max-width: 500px;
+        }
+
+        .contact-info {
+            font-size: 13px;
+            margin-top: 10px;
+            color: var(--primary-teal);
+        }
+
+        /* Layout Grid */
+        .main-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 40px;
+        }
+
+        h2 {
+            border-bottom: 1px solid var(--border-light);
+            color: var(--text-dark);
+            font-size: 18px;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .entry {
+            margin-bottom: 15px;
+        }
+
+        .entry-title {
+            font-weight: bold;
+            display: block;
+        }
+
+        .entry-subtitle {
+            font-style: italic;
+            color: var(--text-gray);
+            font-size: 14px;
+        }
+
+        ul {
+            padding-left: 18px;
+            margin: 5px 0;
+        }
+
+        li {
+            font-size: 14px;
+            margin-bottom: 5px;
+            color: var(--text-gray);
+        }
+
+        /* Sidebar Specific Styles */
+        .sidebar {
+            border-left: 1px solid var(--border-light);
+            padding-left: 20px;
+        }
+
+        .skill-tag {
+            display: inline-block;
+            background: #f0f7f6;
+            padding: 4px 10px;
+            border-radius: 4px;
+            margin: 2px;
+            font-size: 12px;
+            border-left: 3px solid var(--primary-teal);
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume-container">
+    <header>
+        <div class="profile-pic">👤</div>
+        <div class="header-text">
+            <h1>Hamza Raza</h1>
+            <p>A dedicated and motivated BSIT student with beginner-level programming skills and a strong interest in software development.</p>
+            <div class="contact-info">
+                📧 hamza.raza.1644@gmail.com
+            </div>
+        </div>
+    </header>
+
+    <div class="main-content">
+        <!-- Main Column -->
+        <div class="left-col">
+            <section class="section">
+                <h2>Work Experience</h2>
+                <div class="entry">
+                    <span class="entry-title">Title / Position</span>
+                    <ul>
+                        <li>Practicing programming concepts using C++ and Python.</li>
+                        <li>Developing small academic and personal projects.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Education</h2>
+                <div class="entry">
+                    <span class="entry-title">MATRIC: SGS (2021)</span>
+                </div>
+                <div class="entry">
+                    <span class="entry-title">INTER: PGC (2023)</span>
+                    <span class="entry-subtitle">Pre-Engineering</span>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Projects</h2>
+                <div class="entry">
+                    <span class="entry-title">Student Management System</span>
+                    <ul>
+                        <li>Developed using C++</li>
+                    </ul>
+                </div>
+                <div class="entry">
+                    <span class="entry-title">Basic Game Project</span>
+                </div>
+            </section>
+        </div>
+
+        <!-- Sidebar Column -->
+        <div class="sidebar">
+            <section class="section">
+                <h2>Skills</h2>
+                <div class="skill-tag">C++</div>
+                <div class="skill-tag">Python</div>
+                <div class="skill-tag">HTML</div>
+                <div class="skill-tag">CSS</div>
+            </section>
+
+            <section class="section">
+                <h2>Achievements</h2>
+                <p style="font-size: 14px; color: var(--text-gray);">Improved coding and logical thinking skills through consistent practice.</p>
+            </section>
+
+            <section class="section">
+                <h2>Languages</h2>
+                <div class="entry">
+                    <span class="entry-title">English</span>
+                    <span class="entry-subtitle">Professional Working Proficiency</span>
+                </div>
+                <div class="entry">
+                    <span class="entry-title">Urdu</span>
+                    <span class="entry-subtitle">Native/Bilingual</span>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Interests</h2>
+                <div class="skill-tag">Software Development</div>
+                <div class="skill-tag">Exploring IT Skills</div>
+            </section>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
